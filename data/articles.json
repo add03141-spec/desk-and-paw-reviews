@@ -1,0 +1,112 @@
+[
+  {
+    "id": "ergonomic-wireless-mice-2026",
+    "title": "Best Ergonomic Wireless Mice for Wrist Pain Relief",
+    "category": "Tech & Gadgets",
+    "summary": "Reduce forearm pronation and desk fatigue with our top vertical and sculpted wireless mice tested for multi-device remote workflows.",
+    "url": "posts/best-ergonomic-wireless-mice-2026.html",
+    "date": "2026-12-22",
+    "readTime": "6 min read",
+    "icon": "mouse",
+    "featured": true
+  },
+  {
+    "id": "gan-multiport-chargers-travel",
+    "title": "Best GaN Multi-Port USB-C Chargers for Work & Travel",
+    "category": "Tech & Gadgets",
+    "summary": "Replace bulky laptop bricks with compact Gallium Nitride adapters that balance heat control, foldable prongs, and intelligent power sharing.",
+    "url": "posts/best-gan-multiport-chargers-travel.html",
+    "date": "2026-12-20",
+    "readTime": "6 min read",
+    "icon": "charger",
+    "featured": false
+  },
+  {
+    "id": "monitor-light-bars-eye-strain",
+    "title": "Best Monitor Light Bars to Reduce Eye Strain in Home Offices",
+    "category": "Tech & Gadgets",
+    "summary": "Illuminate your desk without screen glare using asymmetrical-optic LED bars that save desk space and ease late-night screen fatigue.",
+    "url": "posts/best-monitor-light-bars-eye-strain.html",
+    "date": "2026-12-18",
+    "readTime": "6 min read",
+    "icon": "lightbar",
+    "featured": false
+  },
+  {
+    "id": "mechanical-keyboards-quiet-office",
+    "title": "Best Quiet Mechanical Keyboards for Office & Remote Work",
+    "category": "Tech & Gadgets",
+    "summary": "Tactile typing satisfaction without bothering coworkers or video calls—comparing gasket mounts, damped switches, and wireless ergonomics.",
+    "url": "posts/best-mechanical-keyboards-quiet-office.html",
+    "date": "2026-12-15",
+    "readTime": "6 min read",
+    "icon": "keyboard",
+    "featured": true
+  },
+  {
+    "id": "portable-ssd-drives-creators",
+    "title": "Best Rugged Portable SSDs for Fast Backups & Creators",
+    "category": "Tech & Gadgets",
+    "summary": "Reliable NVMe external drives built with IP-rated enclosures, drop protection, and sustained transfer speeds for photo and video workflows.",
+    "url": "posts/best-portable-ssd-drives-creators.html",
+    "date": "2026-12-12",
+    "readTime": "6 min read",
+    "icon": "ssd",
+    "featured": false
+  },
+  {
+    "id": "automatic-cat-feeders-wifi",
+    "title": "Best Smart Automatic Cat Feeders with App Control & Portion Scheduling",
+    "category": "Pet Gear",
+    "summary": "Keep indoor cats on consistent feeding schedules with Wi-Fi timers, jam-resistant rotors, battery backup, and stainless steel bowls.",
+    "url": "posts/best-automatic-cat-feeders-wifi.html",
+    "date": "2026-12-21",
+    "readTime": "6 min read",
+    "icon": "feeder",
+    "featured": true
+  },
+  {
+    "id": "waterproof-dog-seat-covers",
+    "title": "Best Heavy-Duty Waterproof Dog Car Seat Covers for Backseats",
+    "category": "Pet Gear",
+    "summary": "Protect leather and cloth upholstery from mud, shedding, and claws with quilted hammock seat covers featuring mesh windows and hard bottoms.",
+    "url": "posts/best-waterproof-dog-seat-covers.html",
+    "date": "2026-12-19",
+    "readTime": "6 min read",
+    "icon": "carcover",
+    "featured": false
+  },
+  {
+    "id": "self-cleaning-litter-boxes",
+    "title": "Best Automatic Self-Cleaning Cat Litter Boxes for Odor Control",
+    "category": "Pet Gear",
+    "summary": "Cut daily scooping and trap odors with sensor-equipped automatic litter boxes compared for multi-cat safety, noise, and liner convenience.",
+    "url": "posts/best-self-cleaning-litter-boxes.html",
+    "date": "2026-12-16",
+    "readTime": "6 min read",
+    "icon": "litterbox",
+    "featured": false
+  },
+  {
+    "id": "orthopedic-dog-beds-large-dogs",
+    "title": "Best Orthopedic Memory Foam Dog Beds for Large & Senior Dogs",
+    "category": "Pet Gear",
+    "summary": "Support aging joints and heavy breeds with dense egg-crate and memory foam bolsters paired with washable waterproof liners.",
+    "url": "posts/best-orthopedic-dog-beds-large-dogs.html",
+    "date": "2026-12-14",
+    "readTime": "6 min read",
+    "icon": "dogbed",
+    "featured": false
+  },
+  {
+    "id": "pet-hair-grooming-vacuums",
+    "title": "Best Quiet Pet Grooming Vacuum Kits for Shedding Dogs & Cats",
+    "category": "Pet Gear",
+    "summary": "Capture loose undercoat straight into a dustbin while brushing and trimming—evaluating low-decibel motors, suction modes, and hose reach.",
+    "url": "posts/best-pet-hair-grooming-vacuums.html",
+    "date": "2026-12-10",
+    "readTime": "6 min read",
+    "icon": "vacuum",
+    "featured": false
+  }
+]
