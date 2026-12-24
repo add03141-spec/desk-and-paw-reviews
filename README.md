@@ -49,7 +49,7 @@ Once approved by Amazon Associates, replace `YOUR_TAG-20` with your actual track
 grep -rl "YOUR_TAG-20" posts/ | xargs sed -i 's/YOUR_TAG-20/yourstore-20/g'
 ```
 
-Also update the placeholder contact emails (`editorial@deskandpaw.example` in `about.html` and `privacy@deskandpaw.example` in `privacy.html`) with your real inbox before submitting for AdSense or Amazon review.
+Contact emails in `about.html` and `privacy.html` are configured to `add03141@gmail.com` — update them anytime if you move to a custom domain inbox.
 
 ## Local Preview
 
