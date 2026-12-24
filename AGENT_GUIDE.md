@@ -43,12 +43,12 @@ Every new or edited article MUST satisfy all four rules:
 4. **Affiliate Link Format & Tag:**
    All outbound Amazon CTAs must use:
    ```html
-   <a class="amazon-cta-btn" href="https://www.amazon.com/s?k=URL+Encoded+Product+Name&tag=YOUR_TAG-20" target="_blank" rel="nofollow sponsored noopener">
+   <a class="amazon-cta-btn" href="https://www.amazon.com/s?k=URL+Encoded+Product+Name&tag=01zheming20-20" target="_blank" rel="nofollow sponsored noopener">
      Check Latest Price on Amazon
      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3h6v6M17 3L9 11M15 11v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>
    </a>
    ```
-   - Never drop `tag=YOUR_TAG-20` (unless the repo owner has already replaced it with their live tag—always match the existing tag used across `posts/`!).
+   - Never drop `tag=01zheming20-20` (unless the repo owner has already replaced it with their live tag—always match the existing tag used across `posts/`!).
    - Always include `target="_blank" rel="nofollow sponsored noopener"`.
 
 ---

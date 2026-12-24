@@ -37,16 +37,16 @@ No frameworks, no npm build step, no external product image URLs, and no backend
 
 ## Replacing Your Amazon Associates Tag
 
-All product CTA links currently use the placeholder tag `YOUR_TAG-20`:
+All product CTA links currently use the placeholder tag `01zheming20-20`:
 
 ```text
-https://www.amazon.com/s?k=<keywords>&tag=YOUR_TAG-20
+https://www.amazon.com/s?k=<keywords>&tag=01zheming20-20
 ```
 
-Once approved by Amazon Associates, replace `YOUR_TAG-20` with your actual tracking ID (e.g., `yourstore-20`) across `posts/`:
+Once approved by Amazon Associates, replace `01zheming20-20` with your actual tracking ID (e.g., `yourstore-20`) across `posts/`:
 
 ```bash
-grep -rl "YOUR_TAG-20" posts/ | xargs sed -i 's/YOUR_TAG-20/yourstore-20/g'
+grep -rl "01zheming20-20" posts/ | xargs sed -i 's/01zheming20-20/yourstore-20/g'
 ```
 
 Contact emails in `about.html` and `privacy.html` are configured to `add03141@gmail.com` — update them anytime if you move to a custom domain inbox.
