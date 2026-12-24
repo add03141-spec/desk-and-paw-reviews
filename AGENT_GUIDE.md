@@ -18,6 +18,8 @@
 | `js/post.js` | Article/page helper | Powers reading progress bar (`#reading-progress`), mobile nav toggle, and footer year. |
 | `data/articles.json` | Single source of truth | JSON array consumed by `index.html`. |
 | `posts/*.html` | Individual review guides | Self-contained HTML5 files referencing `../css/style.css` and `../js/post.js`. |
+| `sitemap.xml` | Search engine sitemap | Lists the homepage, static pages, and every `posts/*.html` article with absolute GitHub Pages URLs. Update it whenever a page is added, removed, or renamed. |
+| `robots.txt` | Crawler directives | Allows crawling and points search engines to `sitemap.xml`. |
 
 **Zero-Build Rule:** Only pure HTML5, CSS3, and Vanilla ES6 JavaScript are allowed. Do not introduce React, Vite, Tailwind, npm dependencies, or server-side templates. Always use **relative paths** so GitHub Pages subpath hosting (`/<repo-name>/`) works without broken links.
 
@@ -134,7 +136,7 @@ Every new or edited article MUST satisfy all four rules:
 
 ## 4. `data/articles.json` Update Rules
 
-Whenever you add a file inside `posts/`, append a matching object to the array in `data/articles.json`:
+Whenever you add a file inside `posts/`, append a matching object to the array in `data/articles.json` and add the article's absolute GitHub Pages URL (with its `date` as `<lastmod>`) to `sitemap.xml`:
 
 ```json
 {
@@ -185,3 +187,7 @@ Before committing new articles, run these quick checks from the repo root:
    grep -rL "As an Amazon Associate I earn from qualifying purchases." index.html about.html privacy.html disclaimer.html posts/*.html || echo "PASS: All pages contain required disclosure"
    ```
 5. **Verify all `data/articles.json` URLs resolve to real files** and preview locally via `python3 -m http.server`.
+6. **Validate `sitemap.xml`** (well-formed XML; every `<loc>` maps to a real page, including each new article):
+   ```bash
+   python3 -c 'import xml.etree.ElementTree as ET; r=ET.parse("sitemap.xml").getroot(); ns={"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}; print(len(r.findall("s:url",ns)), "sitemap URLs valid")'
+   ```

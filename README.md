@@ -13,6 +13,7 @@ No frameworks, no npm build step, no external product image URLs, and no backend
   - Price tiers (`$ Budget`, `$$ Mid-Range`, `$$$ Premium`) instead of hardcoded dollar figures.
   - Mandatory Amazon disclosure sentence at the top of every article and in every page footer: *"As an Amazon Associate I earn from qualifying purchases."*
   - Dedicated [`about.html`](about.html), [`privacy.html`](privacy.html), and [`disclaimer.html`](disclaimer.html) pages linked sitewide.
+- **Search-Engine Ready**: [`sitemap.xml`](sitemap.xml) lists the homepage, static pages, and all 10 reviews for Google Search Console submission; [`robots.txt`](robots.txt) allows crawling and points to the sitemap.
 - **Multi-Agent Ready**: Complete authoring standards and handoff instructions live in [`AGENT_GUIDE.md`](AGENT_GUIDE.md).
 
 ## Project Structure
@@ -31,6 +32,8 @@ No frameworks, no npm build step, no external product image URLs, and no backend
 ├── data/
 │   └── articles.json           # Central metadata index for all reviews
 ├── posts/                      # 10 full-length product review articles
+├── sitemap.xml                 # Search engine sitemap (homepage, static pages, all reviews)
+├── robots.txt                  # Crawler directives pointing to sitemap.xml
 ├── AGENT_GUIDE.md              # Strict handoff rules for future AI Agents
 └── README.md                   # Setup, tag replacement, and deployment guide
 ```
@@ -67,6 +70,7 @@ Then visit `http://localhost:8000`.
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, set **Source** to **Deploy from a branch**, pick `main` and `/ (root)`, then save.
 4. All asset and article paths are relative, so the site works seamlessly on both `https://<user>.github.io/<repo>/` and custom domains.
+5. In Google Search Console, add the site as a **URL-prefix** property (`https://add03141-spec.github.io/desk-and-paw-reviews/`), verify ownership, then submit `sitemap.xml` under **Sitemaps**.
 
 ## Adding New Articles (For Humans & AI Agents)
 
