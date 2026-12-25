@@ -74,6 +74,24 @@
       <rect x="44" y="9" width="12" height="7" rx="2.5" fill="currentColor" fill-opacity="0.2"/>
       <line x1="18" y1="18" x2="30" y2="18"/>
     </svg>`,
+    cabletray: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M8 24h48l-5 18H13z" fill="currentColor" fill-opacity="0.1"/>
+      <path d="M20 24v-7h24v7"/>
+      <path d="M18 50c6-4 10 3 16 0s10 3 14-1" stroke-opacity="0.55"/>
+    </svg>`,
+    silentmouse: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="16" y="8" width="28" height="48" rx="14" fill="currentColor" fill-opacity="0.08"/>
+      <line x1="30" y1="8" x2="30" y2="26"/>
+      <rect x="27.5" y="16" width="5" height="9" rx="2.5" fill="currentColor"/>
+      <path d="M50 22l5-4M52 32h6" stroke-opacity="0.55"/>
+    </svg>`,
+    fountain: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M32 8c8 12 14 19 14 27a14 14 0 1 1-28 0c0-8 6-15 14-27z" fill="currentColor" fill-opacity="0.1"/>
+      <path d="M26 38a6 6 0 0 0 6 6"/>
+    </svg>`,
+    chewtoy: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20 14a8 8 0 1 1 8 8l8 8a8 8 0 1 1 8 8 8 8 0 1 1-8-8l-8-8a8 8 0 1 1-8-8z" fill="currentColor" fill-opacity="0.1"/>
+    </svg>`,
     default: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <rect x="12" y="10" width="40" height="44" rx="6" fill="currentColor" fill-opacity="0.08"/>
       <line x1="20" y1="24" x2="44" y2="24"/>

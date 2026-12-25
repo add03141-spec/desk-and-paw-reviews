@@ -108,5 +108,49 @@
     "readTime": "6 min read",
     "icon": "vacuum",
     "featured": false
+  },
+  {
+    "id": "best-under-desk-cable-management-trays",
+    "title": "Best Under-Desk Cable Management Trays for Clean Home Offices",
+    "category": "Tech & Gadgets",
+    "summary": "Hide power strips, adapter bricks, and cable clutter beneath your desk with clamp-on and screw-mounted steel trays that keep floors clean and cords reachable.",
+    "url": "posts/best-under-desk-cable-management-trays.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "cabletray",
+    "featured": false
+  },
+  {
+    "id": "best-quiet-wireless-mouse-shared-office",
+    "title": "Best Silent Click Wireless Mice for Libraries & Shared Offices",
+    "category": "Tech & Gadgets",
+    "summary": "Work quietly in libraries and shared offices with silent-switch wireless mice that pair damped clicks with comfortable shapes and months-long battery life.",
+    "url": "posts/best-quiet-wireless-mouse-shared-office.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "silentmouse",
+    "featured": false
+  },
+  {
+    "id": "best-stainless-steel-cat-water-fountains",
+    "title": "Best Quiet Stainless Steel Cat Water Fountains for Hydration",
+    "category": "Pet Gear",
+    "summary": "Encourage reluctant cats to drink more with quiet stainless steel fountains that resist biofilm, filter debris, and keep fresh water moving all day.",
+    "url": "posts/best-stainless-steel-cat-water-fountains.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "fountain",
+    "featured": false
+  },
+  {
+    "id": "best-heavy-duty-dog-chew-toys-aggressive",
+    "title": "Best Indestructible Dog Chew Toys for Aggressive Chewers",
+    "category": "Pet Gear",
+    "summary": "Keep power-chewing dogs safely occupied with dense rubber and nylon heavy-duty chew toys sized for strong jaws, plus supervision and retirement safety guidance.",
+    "url": "posts/best-heavy-duty-dog-chew-toys-aggressive.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "chewtoy",
+    "featured": false
   }
 ]
