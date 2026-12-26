@@ -92,6 +92,18 @@
     chewtoy: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M20 14a8 8 0 1 1 8 8l8 8a8 8 0 1 1 8 8 8 8 0 1 1-8-8l-8-8a8 8 0 1 1-8-8z" fill="currentColor" fill-opacity="0.1"/>
     </svg>`,
+    cushion: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M10 38c8-10 36-10 44 0-2 8-10 12-22 12S12 46 10 38z" fill="currentColor" fill-opacity="0.1"/>
+      <path d="M18 30c6-8 22-8 28 0M32 18v6"/>
+    </svg>`,
+    scratcher: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="26" y="10" width="12" height="38" rx="3" fill="currentColor" fill-opacity="0.1"/>
+      <path d="M26 18h12M26 26h12M26 34h12M14 54h36"/>
+    </svg>`,
+    hairremover: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="14" y="12" width="28" height="18" rx="6" fill="currentColor" fill-opacity="0.1"/>
+      <path d="M42 21h6l4 16M20 42c4-3 8 2 12 0s8 2 12-1"/>
+    </svg>`,
     default: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <rect x="12" y="10" width="40" height="44" rx="6" fill="currentColor" fill-opacity="0.08"/>
       <line x1="20" y1="24" x2="44" y2="24"/>

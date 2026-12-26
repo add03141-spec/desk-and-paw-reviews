@@ -152,5 +152,38 @@
     "readTime": "6 min read",
     "icon": "chewtoy",
     "featured": false
+  },
+  {
+    "id": "best-ergonomic-seat-cushions-back-pain-desk",
+    "title": "Best Ergonomic Seat Cushions & Lumbar Support for Back Pain at Your Desk",
+    "category": "Tech & Gadgets",
+    "summary": "Ease lower-back and tailbone ache during long desk days with memory foam seat cushions and lumbar supports that fix posture without replacing your whole chair.",
+    "url": "posts/best-ergonomic-seat-cushions-back-pain-desk.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "cushion",
+    "featured": false
+  },
+  {
+    "id": "best-cat-scratchers-save-furniture",
+    "title": "Best Cat Scratchers to Save Your Furniture From Claws",
+    "category": "Pet Gear",
+    "summary": "Redirect destructive scratching away from sofas and door frames with tall sisal posts, cardboard loungers, and wall-mounted scratchers cats actually choose over furniture.",
+    "url": "posts/best-cat-scratchers-save-furniture.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "scratcher",
+    "featured": false
+  },
+  {
+    "id": "best-pet-hair-removers-furniture-clothes",
+    "title": "Best Pet Hair Removers for Furniture, Clothes & Car Seats",
+    "category": "Pet Gear",
+    "summary": "Clear embedded dog and cat hair from sofas, bedding, clothes, and car seats with reusable rollers, scrapers, and sponges that beat disposable lint sheets.",
+    "url": "posts/best-pet-hair-removers-furniture-clothes.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "hairremover",
+    "featured": false
   }
 ]
